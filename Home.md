@@ -1,3 +1,3 @@
 Resources to Implement:
 
-Image Slider[https://github.com/slamcode/cato.js]
+Image Slider - https://github.com/slamcode/cato.js
